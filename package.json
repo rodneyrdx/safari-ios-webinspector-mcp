@@ -28,8 +28,8 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.18.1",
-    "appium-ios-remotexpc": "^0.41.0",
-    "appium-remote-debugger": "^15.6.0",
+    "appium-ios-remotexpc": "^6.2.3",
+    "appium-remote-debugger": "^19.1.43",
     "ws": "^8.18.3"
   },
   "devDependencies": {
